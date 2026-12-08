@@ -1,3 +1,5 @@
+> **HISTORICAL / SUPERSEDED:** This V1 checkpoint predates the current ArgLearn role and Arg Functional v1 integration. Preserve it as historical evidence, not as current implementation status or next-step instruction. See [ECOSYSTEM_STATUS_2026-12-08.md](./ECOSYSTEM_STATUS_2026-12-08.md).
+
 # ArgLearn V1 Checkpoint
 
 Status: GREEN / FROZEN
