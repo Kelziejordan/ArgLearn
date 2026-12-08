@@ -38,3 +38,8 @@ The overall ACL-001 lifecycle, complete adaptive learning loop, and full Arg eco
 Observe -> identify gap -> hypothesize -> design experiment -> execute under authorization -> analyze -> derive finding -> record evidence -> assess confidence -> identify next gap.
 
 Evidence outranks declared capability. Improvements require governed evaluation before adoption.
+
+
+## Current ecosystem status — 2026-12-08
+
+See [ArgLearn — ecosystem status — 2026-12-08](./ECOSYSTEM_STATUS_2026-12-08.md) for the current evidence-based status, exact ARG Functional v1 candidate identity, verified boundaries, remaining acceptance gates, and protected scope. This dated status note supplements historical records; it does not rewrite them.
